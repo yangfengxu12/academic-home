@@ -14,11 +14,11 @@ main:
   # - title: "Biography"
   #   url: /#biography
 
-  - title: "Research"
-    url: /#research
+  - title: "Projects"
+    url: /#projects
 
   - title: "Publications"
-    url: /#publications
+    url: /publications/
 
   - title: "Awards"
     url: /#awards
